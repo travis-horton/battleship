@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #35: Bump ws** · [PR #35](https://github.com/travis-horton/battleship/pull/35) · merged 26.1214.0933 · v1.0.9
+- Behind the scenes: an automatic dependency update — "Bump ws".
+
 **battleship #34: Bump cross-spawn from 6.0.5 to 6.0.10** · [PR #34](https://github.com/travis-horton/battleship/pull/34) · merged 26.1214.0927 · v1.0.8
 - Behind the scenes: an automatic dependency update — "Bump cross-spawn from 6.0.5 to 6.0.10".
 
