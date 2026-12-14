@@ -5,6 +5,11 @@
 # conflict after a neighbour landed first) fails this run harmlessly; Dependabot rebases it,
 # and that push (`synchronize`) runs this again and merges it.
 #
+# Retry (26.1214): when two updates land at almost the same moment, the second merge can fail
+# with "Base branch was modified" and nothing re-runs it (no conflict, so no rebase), leaving
+# the PR open for days (templates#15, wander#43/#45, 26.1205-1209). The merge step now tries
+# up to 6 times, 20 s apart, and stops early if the PR is already merged or closed.
+#
 # HISTORY.md: a merge made with GITHUB_TOKEN starts no other workflow, so history.yml's
 # `append` job would never see it. The last step starts history.yml by hand instead —
 # workflow_dispatch is one of the two events a GITHUB_TOKEN is allowed to start — and its
@@ -35,7 +40,15 @@ jobs:
           UPDATE: ${{ steps.meta.outputs.update-type }}
         run: |
           echo "Dependabot: $DEPS ($UPDATE)"
-          gh pr merge --merge "$PR_URL"
+          for try in 1 2 3 4 5 6; do
+            state=$(gh pr view "$PR_URL" --json state -q .state)
+            if [ "$state" != OPEN ]; then echo "PR is $state; nothing to merge"; exit 0; fi
+            if gh pr merge --merge "$PR_URL"; then exit 0; fi
+            echo "merge try $try failed; waiting 20 s"
+            sleep 20
+          done
+          echo "gave up after 6 tries"
+          exit 1
       - name: file it in HISTORY.md (history.yml's catch-up)
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
