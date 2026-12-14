@@ -1,6 +1,6 @@
 {
   "name": "battleship",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "main": "server.js",
   "author": "kiddspazz (https://www.travish.com)",
   "license": "ISC",

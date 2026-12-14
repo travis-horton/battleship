@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #42: Bump browserify-sign from 4.0.4 to 4.2.6** · [PR #42](https://github.com/travis-horton/battleship/pull/42) · merged 26.1214.1003 · v1.0.23
+- Behind the scenes: an automatic dependency update — "Bump browserify-sign from 4.0.4 to 4.2.6".
+
 **battleship #47: Bump is-svg and postcss-svgo** · [PR #47](https://github.com/travis-horton/battleship/pull/47) · merged 26.1214.1003 · v1.0.22
 - Behind the scenes: an automatic dependency update — "Bump is-svg and postcss-svgo".
 
