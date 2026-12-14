@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #39: Bump tmp and eslint** · [PR #39](https://github.com/travis-horton/battleship/pull/39) · merged 26.1214.0939 · v1.0.11
+- Behind the scenes: an automatic dependency update — "Bump tmp and eslint".
+
 **battleship #38: Dependabot's updates merge themselves** · [PR #38](https://github.com/travis-horton/battleship/pull/38) · merged 26.1214.0937 · v1.0.10
 - Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
 
