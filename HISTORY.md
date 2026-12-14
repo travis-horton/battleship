@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #36: Bump js-yaml from 3.13.1 to 3.15.3** · [PR #36](https://github.com/travis-horton/battleship/pull/36) · merged 26.1214.0942 · v1.0.17
+- Behind the scenes: an automatic dependency update — "Bump js-yaml from 3.13.1 to 3.15.3".
+
 **battleship #37: Bump @babel/core from 7.11.6 to 7.29.19** · [PR #37](https://github.com/travis-horton/battleship/pull/37) · merged 26.1214.0941 · v1.0.16
 - Behind the scenes: an automatic dependency update — "Bump @babel/core from 7.11.6 to 7.29.19".
 
