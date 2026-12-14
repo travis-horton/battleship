@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #40: Bump minimatch from 3.0.4 to 3.1.5** · [PR #40](https://github.com/travis-horton/battleship/pull/40) · merged 26.1214.0940 · v1.0.12
+- Behind the scenes: an automatic dependency update — "Bump minimatch from 3.0.4 to 3.1.5".
+
 **battleship #39: Bump tmp and eslint** · [PR #39](https://github.com/travis-horton/battleship/pull/39) · merged 26.1214.0939 · v1.0.11
 - Behind the scenes: an automatic dependency update — "Bump tmp and eslint".
 
