@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #45: Bump cipher-base from 1.0.4 to 1.0.7** · [PR #45](https://github.com/travis-horton/battleship/pull/45) · merged 26.1214.0941 · v1.0.15
+- Behind the scenes: an automatic dependency update — "Bump cipher-base from 1.0.4 to 1.0.7".
+
 **battleship #44: Bump semver from 5.7.0 to 5.7.2** · [PR #44](https://github.com/travis-horton/battleship/pull/44) · merged 26.1214.0941 · v1.0.14
 - Behind the scenes: an automatic dependency update — "Bump semver from 5.7.0 to 5.7.2".
 
