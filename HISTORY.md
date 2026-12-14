@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #47: Bump is-svg and postcss-svgo** · [PR #47](https://github.com/travis-horton/battleship/pull/47) · merged 26.1214.1003 · v1.0.22
+- Behind the scenes: an automatic dependency update — "Bump is-svg and postcss-svgo".
+
 **battleship #50: library updates retry their merge instead of getting stuck** · [PR #50](https://github.com/travis-horton/battleship/pull/50) · merged 26.1214.1000 · v1.0.21
 - Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
 
