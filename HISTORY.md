@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #49: Bump json-schema and jsprim** · [PR #49](https://github.com/travis-horton/battleship/pull/49) · merged 26.1214.0942 · v1.0.20
+- Behind the scenes: an automatic dependency update — "Bump json-schema and jsprim".
+
 **battleship #48: Bump color-string from 1.5.3 to 1.9.1** · [PR #48](https://github.com/travis-horton/battleship/pull/48) · merged 26.1214.0942 · v1.0.19
 - Behind the scenes: an automatic dependency update — "Bump color-string from 1.5.3 to 1.9.1".
 
