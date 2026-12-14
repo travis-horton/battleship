@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #50: library updates retry their merge instead of getting stuck** · [PR #50](https://github.com/travis-horton/battleship/pull/50) · merged 26.1214.1000 · v1.0.21
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **battleship #49: Bump json-schema and jsprim** · [PR #49](https://github.com/travis-horton/battleship/pull/49) · merged 26.1214.0942 · v1.0.20
 - Behind the scenes: an automatic dependency update — "Bump json-schema and jsprim".
 
