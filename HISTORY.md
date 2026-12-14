@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #48: Bump color-string from 1.5.3 to 1.9.1** · [PR #48](https://github.com/travis-horton/battleship/pull/48) · merged 26.1214.0942 · v1.0.19
+- Behind the scenes: an automatic dependency update — "Bump color-string from 1.5.3 to 1.9.1".
+
 **battleship #46: Bump ansi-regex** · [PR #46](https://github.com/travis-horton/battleship/pull/46) · merged 26.1214.0942 · v1.0.18
 - Behind the scenes: an automatic dependency update — "Bump ansi-regex".
 
