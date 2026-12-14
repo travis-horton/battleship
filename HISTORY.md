@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #37: Bump @babel/core from 7.11.6 to 7.29.19** · [PR #37](https://github.com/travis-horton/battleship/pull/37) · merged 26.1214.0941 · v1.0.16
+- Behind the scenes: an automatic dependency update — "Bump @babel/core from 7.11.6 to 7.29.19".
+
 **battleship #45: Bump cipher-base from 1.0.4 to 1.0.7** · [PR #45](https://github.com/travis-horton/battleship/pull/45) · merged 26.1214.0941 · v1.0.15
 - Behind the scenes: an automatic dependency update — "Bump cipher-base from 1.0.4 to 1.0.7".
 
