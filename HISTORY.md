@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #38: Dependabot's updates merge themselves** · [PR #38](https://github.com/travis-horton/battleship/pull/38) · merged 26.1214.0937 · v1.0.10
+- Behind the scenes: a new automatic job merges each library update from Dependabot as soon as it opens, then asks the change-log job to record it, so the updates keep landing without anyone clicking merge.
+
 **battleship #35: Bump ws** · [PR #35](https://github.com/travis-horton/battleship/pull/35) · merged 26.1214.0933 · v1.0.9
 - Behind the scenes: an automatic dependency update — "Bump ws".
 
