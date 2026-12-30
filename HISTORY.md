@@ -4,6 +4,9 @@ Newest first, back to the project's first day.
 
 ## December 2026
 
+**battleship #51: Bump minimatch from 11.0.13 to 11.0.31** · [PR #51](https://github.com/travis-horton/battleship/pull/51) · merged 26.1230.1330 · v1.0.24
+- Behind the scenes: an automatic dependency update — "Bump minimatch from 11.0.13 to 11.0.31".
+
 **battleship #42: Bump browserify-sign from 4.0.4 to 4.2.6** · [PR #42](https://github.com/travis-horton/battleship/pull/42) · merged 26.1214.1003 · v1.0.23
 - Behind the scenes: an automatic dependency update — "Bump browserify-sign from 4.0.4 to 4.2.6".
 
