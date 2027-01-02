@@ -10,6 +10,11 @@
 # the PR open for days (templates#15, wander#43/#45, 26.1205-1209). The merge step now tries
 # up to 6 times, 20 s apart, and stops early if the PR is already merged or closed.
 #
+# Libraries only (27.0101): `merge` runs only for npm updates, whose branches Dependabot names
+# dependabot/npm_and_yarn/... A new version of a GitHub Action, such as the fetch-metadata
+# helper below (dependabot.yml asks monthly), stays open for a person to merge: this job can
+# write to the repo, so the code it runs is pinned to a full commit and changes only by hand.
+#
 # HISTORY.md: a merge made with GITHUB_TOKEN starts no other workflow, so history.yml's
 # `append` job would never see it. The last step starts history.yml by hand instead —
 # workflow_dispatch is one of the two events a GITHUB_TOKEN is allowed to start — and its
@@ -25,11 +30,11 @@ permissions:
 
 jobs:
   merge:
-    if: github.event.pull_request.user.login == 'dependabot[bot]'
+    if: github.event.pull_request.user.login == 'dependabot[bot]' && startsWith(github.event.pull_request.head.ref, 'dependabot/npm_and_yarn/')
     runs-on: ubuntu-latest
     steps:
       - id: meta
-        uses: dependabot/fetch-metadata@v3
+        uses: dependabot/fetch-metadata@25dd0e34f4fe68f24cc83900b1fe3fe149efef98 # v3.1.0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
       - name: merge it
