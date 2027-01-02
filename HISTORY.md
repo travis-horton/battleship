@@ -93,7 +93,7 @@ Newest first, back to the project's first day.
 
 ## October 2020
 
-**Newer build tools, and two automatic security updates merged in** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2020-10-07&until=2020-10-07) · merged 20.1007.1458 · v0.1.52
+**Newer build tools, and two automatic security updates merged in** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2020-10-07&until=2020-10-07) · merged 20.1007.1458 · v0.1.52
 - **[Two automatic security updates merged in](https://github.com/travis-horton/battleship/commit/33b77c3)** · merged 20.1007.1458
   Behind the scenes: brought in two automatic security updates that had been accepted on GitHub on 20.0801 ([PR #10](https://github.com/travis-horton/battleship/pull/10) and [PR #11](https://github.com/travis-horton/battleship/pull/11): newer versions of two small borrowed libraries, lodash and elliptic). The update made a minute earlier already covered them, so no file actually changed.
 - **[Newer build tools](https://github.com/travis-horton/battleship/commit/6a3b167)** · merged 20.1007.1457
@@ -119,7 +119,7 @@ Newest first, back to the project's first day.
 - Behind the scenes: more code-style fixes across the setup check, joining, ships and shooting code, and the board square was rewritten in the newer, simpler style the rest of the screens already used.
   Behind the scenes: by mistake, it also rewrote three checks in a way that cannot work: the check of your player name, game ID, board size and number of players when you submit the setup form, and the two "are all the ships placed?" checks. Submitting the setup form now stops with an error instead of starting or joining a game; this has not been fixed since. (Later fixed on 26.1010, in battleship #29: the setup form works again.)
 
-**Code tidy-up begins, and the database settings move out of the page** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2020-02-16&until=2020-02-16) · merged 20.0216.2350 · v0.1.47
+**Code tidy-up begins, and the database settings move out of the page** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2020-02-16&until=2020-02-17) · merged 20.0216.2350 · v0.1.47
 - **[Tidy-up, part 4](https://github.com/travis-horton/battleship/commit/e7111d4)** · merged 20.0216.2350
   Behind the scenes: rewrapped the welcome page's long paragraphs, and every screen got a fallback message ("Oops. Something went wrong.") for an unexpected state.
   Behind the scenes: by mistake, it also rewrote two spots, the list of each player's color on the game screen and the tally of earlier hits after a round of shooting, in a way that cannot work, so the game screen fails to appear once play begins. This has not been fixed since. (Later fixed on 26.1010, in battleship #29: the game screen appears again.)
@@ -139,7 +139,7 @@ Newest first, back to the project's first day.
 - Fixed: since the 20.0107 repeat-hit fix, any volley that landed on a ship stalled the game: the shots weren't saved and the turn never passed to the next player. Now it works again.
   Behind the scenes: the repair went back to the 20.0106 way of spotting repeat hits, so the problem the 20.0107 fix was aimed at came back: a square the board's own owner fired at earlier still counts as "already hit", and a ship can fail to sink. (Later fixed on 26.1010, in battleship #29: an opponent's hit on a square you fired at yourself now counts, and the ship sinks.)
 
-**Intro rewrite, repeat-hit fix, record table order** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2020-01-07&until=2020-01-07) · merged 20.0107.1755 · v0.1.45
+**Intro rewrite, repeat-hit fix, record table order** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2020-01-07&until=2020-01-08) · merged 20.0107.1755 · v0.1.45
 - **[Player colours show on every shot](https://github.com/travis-horton/battleship/commit/b9ba99d)** · merged 20.0107.0630
   Fixed: a square that was shot at now always shows the colour of the player who fired, instead of being covered by other colouring. Red and black, two of the right-click note colours, still show on top.
 - **[Intro rewrite and repeat-hit fix](https://github.com/travis-horton/battleship/commit/49756b5)** · merged 20.0107.1233
@@ -199,7 +199,7 @@ Newest first, back to the project's first day.
 **Record table works with more than two players** · [commit](https://github.com/travis-horton/battleship/commit/d61f532) · merged 19.1224.1436 · v0.1.37
 - Fixed: in games with three or four players, the hits record lumped all the other players into one column. Each player now gets their own column.
 
-**Shooting finished, and hits recorded** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-12-23&until=2019-12-23) · merged 19.1223.2030 · v0.1.36
+**Shooting finished, and hits recorded** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-12-23&until=2019-12-24) · merged 19.1223.2030 · v0.1.36
 - **[Rounds and new layout](https://github.com/travis-horton/battleship/commit/84a5366)** · merged 19.1223.1307
   New: when the last player in the turn order fires, the turn number goes up and the round starts over. The screen is rearranged: your shooting board and your own ships sit side by side, the Fire button is below them, and the other players' boards come after, with the information panel alongside.
 - **[Hits tracker](https://github.com/travis-horton/battleship/commit/40f59f8)** · merged 19.1223.2030
@@ -208,7 +208,7 @@ Newest first, back to the project's first day.
 **Turns pass from player to player** · [commit](https://github.com/travis-horton/battleship/commit/8c34ed1) · merged 19.1222.2046 · v0.1.35
 - New: pressing Fire hands the turn to the next player in the order, and the information panel says whose turn it is. Shots already fired now show in red on the boards they hit, including your own. This version also asked for a turn-by-turn record table that wasn't saved to the repo until 19.1226, so a fresh copy of the game couldn't start until then.
 
-**The first turn goes to someone** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-12-21&until=2019-12-21) · merged 19.1221.1826 · v0.1.34
+**The first turn goes to someone** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-12-21&until=2019-12-22) · merged 19.1221.1826 · v0.1.34
 - **[Groundwork for the squares](https://github.com/travis-horton/battleship/commit/87c25e5)** · merged 19.1221.0740
   Behind the scenes: a start on rewriting each board square in a simpler style, not used yet. The squares also get ready to mark shots that were fired, separately from shots being aimed.
 - **[First turn](https://github.com/travis-horton/battleship/commit/ddce7cf)** · merged 19.1221.1826
@@ -222,7 +222,7 @@ Newest first, back to the project's first day.
 - New: during shooting, an information panel shows how many players are connected out of the total, their names, and the turn number. The ship-placement board no longer shows shots.
   Behind the scenes: groundwork for shuffling the turn order once everyone has placed their ships. (A mistake kept it from running until 19.1219.)
 
-**Library updates; notes kept private** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-12-16&until=2019-12-16) · merged 19.1216.2147 · v0.1.31
+**Library updates; notes kept private** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-12-16&until=2019-12-17) · merged 19.1216.2147 · v0.1.31
 - **[Build tool update](https://github.com/travis-horton/battleship/commit/726ebbf)** · merged 19.1216.1622
   Behind the scenes: one of the tools that builds the game was updated to a newer version. This accidentally set serialize-to-js back to 3.0.0.
 - **[serialize-to-js again](https://github.com/travis-horton/battleship/commit/677146d)** · merged 19.1216.1624
@@ -233,13 +233,13 @@ Newest first, back to the project's first day.
 **Shooting screen works again** · [commit](https://github.com/travis-horton/battleship/commit/f5d78c8) · merged 19.1215.1053 · v0.1.30
 - Fixed: since the 19.1130 reshuffle, the board squares couldn't check whether they had been shot at, which broke the shooting screen. They can again.
 
-**Housekeeping and a security update** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-12-06&until=2019-12-06) · merged 19.1206.1807 · v0.1.29
+**Housekeeping and a security update** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-12-06&until=2019-12-07) · merged 19.1206.1807 · v0.1.29
 - **[Editor index file ignored](https://github.com/travis-horton/battleship/commit/9637fdd)** · merged 19.1206.1559
   Behind the scenes: an index file that a code editor creates is no longer saved to the repo.
 - **[serialize-to-js update](https://github.com/travis-horton/battleship/commit/054627c)** · merged 19.1206.1807
   Behind the scenes: following GitHub's recommendation, the record of exact library versions now asks for serialize-to-js 3.0.1 or later, instead of 3.0.0.
 
-**Notes moved into the README; build cache out of the repo** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-12-04&until=2019-12-04) · merged 19.1204.0938 · v0.1.28
+**Notes moved into the README; build cache out of the repo** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-12-04&until=2019-12-04) · merged 19.1204.0938 · v0.1.28
 - **[Notes into the README](https://github.com/travis-horton/battleship/commit/b1b7cc1)** · merged 19.1204.0845
   Behind the scenes: the separate notes file was folded into the README. The note about cancelling the game ID prompt was dropped, since that was fixed on 19.1130.
 - **[Build cache removed](https://github.com/travis-horton/battleship/commit/bb95288)** · merged 19.1204.0849
@@ -249,7 +249,7 @@ Newest first, back to the project's first day.
 
 ## November 2019
 
-**Code split into sections, and a new online database** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-11-30&until=2019-11-30) · merged 19.1130.1800 · v0.1.27
+**Code split into sections, and a new online database** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-11-30&until=2019-12-01) · merged 19.1130.1800 · v0.1.27
 - **[Split into sections; new online database](https://github.com/travis-horton/battleship/commit/2631f78)** · merged 19.1130.1227
   Behind the scenes: the game's helper code was split into separate files for setup, ships and shooting. The game now connects to a different Firebase project, so games saved in the old one can't be reached; this changed the Firebase web configuration (the online-database connection settings) in the public page. It also switched to a newer version of Firebase's web library and turned on Firebase's visitor statistics.
 - **[Joining and setup moved out of the main code](https://github.com/travis-horton/battleship/commit/88f4941)** · merged 19.1130.1700
@@ -276,7 +276,7 @@ Newest first, back to the project's first day.
 
 ## August 2019
 
-**Notes and a library refresh** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-08-02&until=2019-08-02) · merged 19.0802.0949 · v0.1.22
+**Notes and a library refresh** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-08-02&until=2019-08-02) · merged 19.0802.0949 · v0.1.22
 - **[To-do notes](https://github.com/travis-horton/battleship/commit/5f2bfed)** · merged 19.0802.0946
   Behind the scenes: a page of working notes was added to the project. It lists things to look into (giving each screen of the game its own web address, a ready-made add-on for that, and a choice between two build tools), a warning the game was printing, and one known bug: pressing Cancel on the "Enter game id" box still goes ahead and asks again.
 - **[Library refresh](https://github.com/travis-horton/battleship/commit/94b9d28)** · merged 19.0802.0949
@@ -284,7 +284,7 @@ Newest first, back to the project's first day.
 
 ## July 2019
 
-**Clean-up after the rebuild** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-07-08&until=2019-07-08) · merged 19.0708.1502 · v0.1.21
+**Clean-up after the rebuild** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-07-08&until=2019-07-08) · merged 19.0708.1502 · v0.1.21
 - **[Old version deleted](https://github.com/travis-horton/battleship/commit/6325ff6)** · merged 19.0708.1453
   Behind the scenes: deleted the old single-file version of the game that the merge earlier that day left behind. The game page had already stopped using it, so nothing changed for a player.
 - **[Library versions](https://github.com/travis-horton/battleship/commit/8fd19c7)** · merged 19.0708.1502
@@ -315,14 +315,14 @@ Newest first, back to the project's first day.
 **One board for every purpose** · [commit](https://github.com/travis-horton/battleship/commit/8f8c99b) · merged 19.0227.2057 · v0.1.18
 - Behind the scenes: the three kinds of board (the one you type ships into, the read-only ones, and the shooting board) are now drawn by one shared board, row and square instead of three separate copies, and the light stripe on every third row came back. Two things slipped in the move: the boards after placement lost their "your ships" and "shots at (name)" captions, and the shooting board turned into typing boxes. (Later corrected on 19.0708: the merged rebuild gives every board a caption and makes the shooting board clickable.)
 
-**Readable code and new grid lines** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-02-26&until=2019-02-26) · merged 19.0226.1730 · v0.1.17
+**Readable code and new grid lines** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-02-27&until=2019-02-27) · merged 19.0226.1730 · v0.1.17
 - **[Readable again](https://github.com/travis-horton/battleship/commit/65e7dfa)** · merged 19.0226.1704
   New: the game's lettering changed from Verdana to Georgia.
   Behind the scenes: undid the jumbled layout the automatic formatter had made of the code the day before, using four-space indents. The game itself didn't change.
 - **[Grid lines](https://github.com/travis-horton/battleship/commit/5d83217)** · merged 19.0226.1730
   Fixed: the lines on the boards were uneven; now every square draws its own outline, and the top row gets a top edge, so the grid looks complete. The stripe across every third row was dropped for now (every third column keeps its stripe).
 
-**Formatting and tidying** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-02-25&until=2019-02-25) · merged 19.0225.1453 · v0.1.16
+**Formatting and tidying** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-02-25&until=2019-02-25) · merged 19.0225.1453 · v0.1.16
 - **[Square type](https://github.com/travis-horton/battleship/commit/629caaf)** · merged 19.0225.1033
   Behind the scenes: the squares on the read-only boards changed from paragraph blocks to plain boxes, a step toward lining them up properly.
 - **[Automatic formatter](https://github.com/travis-horton/battleship/commit/b409654)** · merged 19.0225.1144
@@ -330,7 +330,7 @@ Newest first, back to the project's first day.
 - **[Archive deleted](https://github.com/travis-horton/battleship/commit/db8308a)** · merged 19.0225.1453
   Behind the scenes: deleted the archived copy of the original version, since the rebuild had caught up to everything it did.
 
-**Seeing every board** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-02-21&until=2019-02-21) · merged 19.0221.1532 · v0.1.15
+**Seeing every board** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-02-21&until=2019-02-21) · merged 19.0221.1532 · v0.1.15
 - **[All the boards](https://github.com/travis-horton/battleship/commit/3e478e8)** · merged 19.0221.1052
   New: after you lock in your ships you see a "your shooting board", a "Fire ze missiles!" button, a "your ships" board, and a "shots at (name)" board for each other player. Neither the button nor the shooting board does anything yet.
   Fixed: leaving the "Enter game id" box empty no longer goes ahead with a blank ID; the box asks again. (Later changed on 19.0706 so that Cancel takes you back instead.)
@@ -342,7 +342,7 @@ Newest first, back to the project's first day.
 - New: "Join game" works again: it asks for the game ID and a player name, says "No such game in database" for an unknown ID, and lets you log back in by typing the name you used before. Your ship placement is saved to the online game only when you press "Submit ship placement" and confirm "Are you happy with your ship placement?"; after that you see your board as a finished, read-only board.
   Fixed: pressing "Submit ship placement" before all ships are placed now says "You have more ships to place!" The "Game is full" check was added but never actually fired. (Later corrected on 19.0708.)
 
-**Back on the online database** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-02-19&until=2019-02-19) · merged 19.0219.1159 · v0.1.13
+**Back on the online database** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-02-19&until=2019-02-19) · merged 19.0219.1159 · v0.1.13
 - **[Placement finished](https://github.com/travis-horton/battleship/commit/0dbd029)** · merged 19.0219.0854
   New: once all your ships are placed, the instructions and the board are replaced by the message "you've placed enough ships". (Later replaced on 19.0220 by a read-only view of your board.)
   Behind the scenes: the small program that serves the game on your own computer now uses port 8080 instead of 80, which doesn't need administrator rights.
@@ -359,7 +359,7 @@ Newest first, back to the project's first day.
 **Almost caught up** · [commit](https://github.com/travis-horton/battleship/commit/4c4007b) · merged 19.0203.1315 · v0.1.10
 - Behind the scenes: deleted leftover commented-out pieces of the old version's ship-placing code. Nothing changed for a player.
 
-**Ship placement rules, rebuilt** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-02-02&until=2019-02-02) · merged 19.0202.2331 · v0.1.9
+**Ship placement rules, rebuilt** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-02-02&until=2019-02-03) · merged 19.0202.2331 · v0.1.9
 - **[Typing ships onto the board](https://github.com/travis-horton/battleship/commit/cfd95f5)** · merged 19.0202.0754
   New: you can type ship letters (a, b, c, s, d) into the board's squares again, and anything else gets "You didn't enter a ship letter". Instructions sit on the left and the board on the right, with column letters and row numbers. A half-written rule in this version kept the page from loading at all. (Later corrected on 19.0202.)
 - **[Placement rules](https://github.com/travis-horton/battleship/commit/21e99ed)** · merged 19.0202.2331
@@ -371,7 +371,7 @@ Newest first, back to the project's first day.
 **Rebuilding the screens** · [commit](https://github.com/travis-horton/battleship/commit/81dde1e) · merged 19.0131.0007 · v0.1.8
 - New: the rebuild's first working screens: "New game" and "Join game" buttons, a setup form (player name, game ID, board size 10–20, 2–4 players) that explains each mistake, and an empty board with ship-placing instructions. While the rebuild catches up, "Join game" only says it is still under construction, and typing into the board does nothing yet.
 
-**Clean-up and starting over** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-01-30&until=2019-01-30) · merged 19.0130.1200 · v0.1.7
+**Clean-up and starting over** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-01-30&until=2019-01-30) · merged 19.0130.1200 · v0.1.7
 - **[Library folder removed](https://github.com/travis-horton/battleship/commit/0998e9a)** · merged 19.0130.0946
   Behind the scenes: removed the downloaded copies of the add-on libraries (over 300 files) from the project, since anyone can re-download them. A commit three minutes earlier with a similar name ([c212b19](https://github.com/travis-horton/battleship/commit/c212b19)) only tidied punctuation in the game's code.
 - **[Project description](https://github.com/travis-horton/battleship/commit/4e15bb8)** · merged 19.0130.1002
@@ -379,14 +379,14 @@ Newest first, back to the project's first day.
 - **[Starting over](https://github.com/travis-horton/battleship/commit/1e43100)** · merged 19.0130.1200
   Behind the scenes: copied the whole working game into an archive folder and emptied the game page down to a blank frame, to rebuild it from scratch. Until the rebuild caught up, the game page showed nothing. (Later the archive was deleted on 19.0225.)
 
-**Clearer error messages on the new-game form** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-01-07&until=2019-01-07) · merged 19.0107.1532 · v0.1.6
+**Clearer error messages on the new-game form** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-01-07&until=2019-01-07) · merged 19.0107.1532 · v0.1.6
 - **[Error messages that say what's wrong](https://github.com/travis-horton/battleship/commit/76fd05e)** · merged 19.0107.1530
   Fixed: when something on the new-game form was wrong, the alert said only "fail" (or "fail -- userId"), so you had to guess which box to fix. Now each box gets its own message, checked top to bottom: the user name and game ID must be only letters or numbers, the board size must be between 10 and 20, and the number of players must be between 2 and 4.
   New: the form's labels now read "number of players" (it had said "number of users") and "letters and/or numbers only".
 - **[Waiting-message wording](https://github.com/travis-horton/battleship/commit/451d315)** · merged 19.0107.1532
   Behind the scenes: reworded a spare "waiting on other players" message to "Waiting on other players: …". The game no longer shows that message anywhere (after you confirm your ships it shows its own "Waiting on:" list), so players see no change.
 
-**Ship placement fully working again, then hardened after a playtest** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-01-02&until=2019-01-02) · merged 19.0102.1659 · v0.1.5
+**Ship placement fully working again, then hardened after a playtest** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-01-02&until=2019-01-02) · merged 19.0102.1659 · v0.1.5
 - **[Placement saved online, and who you're waiting on](https://github.com/travis-horton/battleship/commit/5ace8f2)** · merged 19.0102.1612
   Fixed: erasing a letter from your board now frees that square, every letter you place or erase is saved to the online game straight away, and Submit correctly tells whether all five ships are placed.
   New: the Submit button now sits right under your board, the other players' boards are shaded grey, and once you confirm your ships the side panel lists, by name, the players who haven't finished placing theirs, updating as they finish.
@@ -395,7 +395,7 @@ Newest first, back to the project's first day.
   Fixed: a playtest found ways to break the game from the new-game form, such as names with spaces or symbols, very long names, or fractional board sizes and player counts. Now the user name and game ID must be letters and numbers only, at most 20 characters, and the board size and number of players must be whole numbers; the form says so above the boxes.
   Behind the scenes: the browser no longer offers to autofill the form's boxes with things you typed before.
 
-**Reorganising the online game (placement briefly broken)** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2019-01-01&until=2019-01-01) · merged 19.0101.2200 · v0.1.4
+**Reorganising the online game (placement briefly broken)** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2019-01-01&until=2019-01-02) · merged 19.0101.2200 · v0.1.4
 - **[Rejoining a game, and "no such game"](https://github.com/travis-horton/battleship/commit/912c7f3)** · merged 19.0101.1357
   New: if you lose your connection, you can join again with the same game ID and the same user name and get your saved board back.
   Fixed: typing a game ID that doesn't exist now says "no such game"; before, nothing happened at all. Your board also starts to fill in letters you placed earlier, though they didn't show up correctly yet.
@@ -414,7 +414,7 @@ Newest first, back to the project's first day.
   New: the page's text is no longer forced into lowercase, and the instructions and "Waiting on other players..." message are now capitalised.
   Behind the scenes: the online database's connection settings, including its key, were written into the project's public files. Still some kinks: a game ID that doesn't exist did nothing at all (fixed on 19.0101), and Submit always said "you have more ships to place!", so nobody could confirm their ships (fixed on 19.0102).
 
-**The other players' boards, and a placement bug fixed** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2018-12-24&until=2018-12-24) · merged 18.1224.1536 · v0.1.2
+**The other players' boards, and a placement bug fixed** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2018-12-24&until=2018-12-24) · merged 18.1224.1536 · v0.1.2
 - **[Stricter placement rules](https://github.com/travis-horton/battleship/commit/5ecc411)** · merged 18.1224.0920
   New: the instructions now say ships may not cross one another (except the submarine, on a diagonal) and no two ships may share a square, though the game didn't enforce either rule yet.
   This change also brought a bug: the third and later letters of any ship were silently wiped from the board as soon as you typed them (fixed later the same day).
@@ -425,7 +425,7 @@ Newest first, back to the project's first day.
   New: once you confirm your ship placement, a board appears for each other player in the game (one fewer than the number of players), labelled "unknown's board" for now.
   Fixed: you can place every letter of a long ship again; the third and later letters are no longer wiped.
 
-**Placing your ships** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2018-12-23&until=2018-12-23) · merged 18.1223.2039 · v0.1.1
+**Placing your ships** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2018-12-23&until=2018-12-24) · merged 18.1223.2039 · v0.1.1
 - **[Your board appears after the form](https://github.com/travis-horton/battleship/commit/8a40ca2)** · merged 18.1223.1512
   New: after you fill in the new-game form, your board appears, as many squares wide and tall as the board size you chose and titled with your name, with a Submit button under it. The instructions and your settings now sit in a column on the left.
   New: typing in a square accepts only the five ship letters (a, b, c, s, d); anything else pops up "must be a ship letter" and clears the square. The squares you typed weren't yet recorded by their real position (fixed the same evening).
@@ -436,7 +436,7 @@ Newest first, back to the project's first day.
   New: you can place your ships. Each ship's letters must touch and run in one straight line (across, down or diagonal), with alerts for "ship is not adjacent", "ship is not in line" and "too many of this ship"; erasing a letter takes it back off the board.
   New: Submit says "you have more ships to place!" until all five ships are complete, then asks "are you happy with your ship placement?" and shows "waiting on other players". The new-game form gains a "game id" box, and the ID you pick replaces the old placeholder; joining a game still turns down every ID, because no games were saved anywhere yet.
 
-**The first boards and the new-game form** · [commits](https://github.com/travis-horton/battleship/commits/master?since=2018-12-21&until=2018-12-21) · merged 18.1221.1959 · v0.1.0
+**The first boards and the new-game form** · [commits](https://github.com/travis-horton/battleship/commits/main?since=2018-12-21&until=2018-12-22) · merged 18.1221.1959 · v0.1.0
 - **[First page: three empty boards](https://github.com/travis-horton/battleship/commit/c3e4d26)** · merged 18.1221.1036
   New: the game's first page shows three 15-by-15 grids, "your board", "player 2's board" and "player 3's board", with letters along the top and bottom and numbers down the sides; every square is a box you can type in. Below them sits an empty "shots fired" list starting at round 1.
   Behind the scenes: added a small web server that serves the game's page, and copied all the code libraries it needs into the project itself.
