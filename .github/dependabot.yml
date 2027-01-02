@@ -1,0 +1,9 @@
+# Once a month, offer new versions of the GitHub Actions the workflows use (27.0101).
+# These pull requests wait for a person: dependabot-auto-merge.yml merges npm updates only.
+# Library (npm) security updates don't come from this file; they go on as before.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
